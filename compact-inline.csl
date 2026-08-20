@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="sort-only" default-locale="en-GB">
+  <info>
+    <title>Nature (single author surname, bold bibliography numbers)</title>
+    <id>http://www.zotero.org/styles/nature-single-author-bold-num</id>
+    <link href="http://www.zotero.org/styles/nature" rel="self"/>
+    <link href="https://www.nature.com/nature/for-authors/formatting-guide" rel="documentation"/>
+    <author>
+      <name>Michael Berkowitz</name>
+      <email>mberkowi@gmu.edu</email>
+    </author>
+    <category citation-format="numeric"/>
+    <category field="science"/>
+    <updated>2026-08-20T00:00:00+00:00</updated>
+    <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
+  </info>
+  <locale xml:lang="en">
+    <terms>
+      <term name="et-al"/>
+    </terms>
+  </locale>
+  <macro name="author-short">
+    <names variable="author">
+      <name form="short"/>
+      <substitute>
+        <names variable="editor"/>
+        <text variable="title"/>
+      </substitute>
+    </names>
+  </macro>
+  <macro name="container-title-short">
+    <choose>
+      <if variable="container-title">
+        <text variable="container-title" form="short"/>
+      </if>
+      <else-if variable="publisher">
+        <text variable="publisher"/>
+      </else-if>
+    </choose>
+  </macro>
+  <macro name="year-date">
+    <date variable="issued">
+      <date-part name="year"/>
+    </date>
+  </macro>
+  <citation collapse="citation-number">
+    <sort>
+      <key variable="citation-number"/>
+    </sort>
+    <layout vertical-align="sup" delimiter=",">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+  <bibliography et-al-min="1" et-al-use-first="1" entry-spacing="0" line-spacing="1">
+    <layout suffix="; ">
+      <text variable="citation-number" font-weight="bold" suffix="-"/>
+      <group delimiter=", ">
+        <text macro="author-short"/>
+        <text macro="container-title-short"/>
+        <text macro="year-date"/>
+      </group>
+    </layout>
+  </bibliography>
+</style>
