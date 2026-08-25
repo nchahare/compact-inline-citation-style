@@ -47,14 +47,14 @@
     <sort>
       <key variable="citation-number"/>
     </sort>
-    <layout vertical-align="sup" delimiter=",">
-      <text variable="citation-number"/>
+    <layout vertical-align="sup" delimiter="," font-weight="normal">
+      <text variable="citation-number" font-weight="normal"/>
     </layout>
   </citation>
   <bibliography et-al-min="1" et-al-use-first="1" entry-spacing="0" line-spacing="1">
     <layout suffix="; ">
       <text variable="citation-number" font-weight="bold" suffix="-"/>
-      <group delimiter=", ">
+      <group delimiter=", " font-weight="normal">
         <text macro="author-short"/>
         <text macro="container-title-short"/>
         <text macro="year-date"/>
